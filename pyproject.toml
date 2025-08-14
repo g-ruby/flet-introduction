@@ -1,0 +1,35 @@
+[project]
+name = "flet-introduction"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Ayaoi Oioyo" }
+]
+dependencies = [
+    "flet>=0.28.3",
+]
+
+[tool.setuptools.package-data]
+"flutter.flet_introduction" = ["**/*"]
+
+[tool.uv]
+dev-dependencies = [
+    "flet[all]==0.28.3",
+    "mkdocs", 
+    "mkdocs-material",
+    "mkdocstrings[python]"
+]
+
+[tool.poetry.group.dev.dependencies]
+flet = {extras = ["all"], version = "0.28.3"}
+mkdocs = "*"
+mkdocstrings = { extras = ["python"], version = "*" }
+mkdocs-material = "*"
+
+[tool.setuptools]
+license-files = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
